@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Get support for DreadDie on iOS and Android.">
+<title>DreadDie Support · Puglia Studio</title>
+<style>
+:root{color-scheme:dark;--ink:#110b18;--panel:#1e1328;--gold:#f4ce86;--cream:#f8efe3;--muted:#c7b4c6;--line:#604451}
+*{box-sizing:border-box}
+html{background:var(--ink);scroll-behavior:smooth}
+body{margin:0;color:var(--cream);font:1rem/1.65 system-ui,sans-serif;background:radial-gradient(ellipse at 50% 0,#2e1427 0,transparent 50rem)}
+a{color:var(--gold);text-underline-offset:.22em}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1.5rem;align-items:center;border-bottom:1px solid var(--line);padding:1rem 0}
+.bar strong{font:700 1.35rem Georgia,serif;color:var(--gold)}
+.bar nav{display:flex;gap:1.1rem;font-size:.9rem}
+.shell{width:min(72rem,calc(100% - 2.2rem));margin:auto}
+.narrow{max-width:51rem}
+h1,h2,h3{font-family:Georgia,serif;color:var(--gold);line-height:1.13}
+h1{margin:0;font-size:clamp(2.6rem,7vw,5.2rem);letter-spacing:-.04em}
+h2{font-size:clamp(1.55rem,4vw,2.3rem);margin:0 0 .6rem}
+h3{font-size:1.22rem;margin:0 0 .5rem}
+p{margin:.55rem 0 1rem}
+.hero{padding:clamp(2.2rem,7vw,5rem) 0 1.9rem}
+.hero p{max-width:40rem;font-size:1.13rem;color:var(--muted)}
+.action{display:inline-block;padding:.55rem 1.05rem;border:1px solid #98704f;border-radius:.3rem;background:#382033;color:#ffdfa2;font-weight:650}
+.cover{border:1px solid var(--line);width:100%;height:auto;display:block}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.3rem 0 2.8rem}
+.cards article,.support-card{background:var(--panel);border:1px solid var(--line);padding:1.25rem;border-radius:.32rem}
+.cards article p,.support-card p{color:var(--muted)}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.5rem,2vw,1.4rem);margin:1.3rem 0 3rem}
+.shots img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.support-card{margin:0 0 2.2rem}
+details{border-top:1px solid var(--line);padding:1rem 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{color:var(--gold);font-weight:650;cursor:pointer}
+footer{margin-top:3rem;border-top:1px solid var(--line);padding:1.3rem 0 2.3rem;color:var(--muted);font-size:.9rem}
+footer a{margin-left:.7rem}
+@media(max-width:40rem){.cards{grid-template-columns:1fr}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.shots img:last-child{display:none}}
+</style>
+</head>
+<body>
+<div class="shell narrow">
+<header class="bar"><strong>DreadDie</strong><nav aria-label="Site"><a href="dreaddie.html">Game</a><a href="support.html">Support</a><a href="./">Privacy</a></nav></header>
+
+<main>
+  <section class="hero">
+    <h1>DreadDie Support</h1>
+    <p>Contact Puglia Studio for help with the game, purchases, saves, or accessibility.</p>
+  </section>
+  <section class="support-card" aria-labelledby="email-title">
+    <h2 id="email-title">Email support</h2>
+    <p>Include your app version, device model, and what happened. A screenshot helps when reporting a game error.</p>
+    <a class="action" href="mailto:app@pugliastudio.com?subject=DreadDie%20support">app@pugliastudio.com</a>
+    <p lang="tr">Türkçe destek için aynı adrese yazabilirsin. Oyun sürümünü, cihaz modelini ve yaşadığın sorunu belirt.</p>
+  </section>
+  <h2>Purchases and saves</h2>
+  <details><summary>How do I restore a purchase?</summary><p>Open <strong>Store → Restore Purchases</strong> while using the store account that made the purchase. This can restore eligible permanent purchases such as Remove Ads and character unlocks.</p></details>
+  <details><summary>Can I restore spent or lost Soul Shards?</summary><p>Soul Shards packs are consumable purchases. Their balance is stored locally on your device. If a purchase did not deliver, email support with the platform and approximate time of purchase.</p></details>
+  <details><summary>Where can I manage privacy choices?</summary><p>Use <strong>Settings → Data</strong> for analytics and crash reporting. Ad consent options are available in <strong>Settings → Privacy Options</strong> when shown. See the <a href="./">DreadDie Privacy Policy</a> for details.</p></details>
+</main>
+<footer>Puglia Studio <a href="mailto:app@pugliastudio.com">app@pugliastudio.com</a></footer>
+</div>
+</body>
+</html>
